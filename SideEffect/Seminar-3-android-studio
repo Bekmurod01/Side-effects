@@ -1,0 +1,131 @@
+1. What is Android Studio, and what four core things does it bundle into one workspace?
+
+Android Studio is the official development tool for creating Android applications. It provides everything developers need in one place:
+   Code editor
+   Emulator
+   Debugger
+   Build system
+
+2. Name three of the reasons the lecture gives for why developers love Android Studio, and briefly explain each.
+   Smart code editor – helps developers write code faster.
+   Emulator – allows us to test apps without a real phone.
+   Debugging tools – help us find and fix errors in our code.
+
+3. List, in order, the four steps to install Android Studio, and state the minimum RAM and free disk space recommended.
+   Download Android Studio from the official website.
+   Open the installer.
+   Follow the installation instructions.
+   Start Android Studio and complete the setup.
+
+4. When creating a new project, name four settings you must configure in the wizard, besides picking a starting template.
+   Project name
+   Package name
+   Save location
+   Programming language (Kotlin or Java)
+
+5. Name the six zones of the main Android Studio window, and for each write one sentence describing what it's used for.
+   Toolbar – contains useful buttons and actions.
+   Project panel – shows project files and folders.
+   Editor – where we write and edit code.
+   Tool windows – provide additional tools and information.
+   Status bar – shows the current IDE status.
+   Navigation bar – helps us navigate between project files.
+
+6. In the Android view of the Project panel, what do the manifests, kotlin+java, and res groups each contain?
+  Manifests – contains the AndroidManifest.xml file with app information and permissions.
+  kotlin+java – contains Kotlin and Java source code.
+  res – contains resources such as images, layouts, colors and strings.
+
+7. What's the difference between Basic completion (Ctrl+Space) and Smart completion (Ctrl+Shift+Space)?
+  Basic completion suggests possible code words and functions while typing.
+  Smart completion gives more specific suggestions based on what type of value or code is expected.
+
+8. During a debug session, what does setting a breakpoint and running in Debug mode let you do that simply hitting Run does not?
+  It allows us to pause the program at a specific line and check variable values step by step. This helps us find errors more easily.
+
+9. Name three of the five key tool windows covered in the lecture, and the keyboard shortcut for each (where one exists).
+   Project – Alt + 1, used to view project files.
+   Logcat – used to view application logs and errors.
+   Terminal – Alt + F12, used to run commands.
+
+10. What is version control, and name the three things it lets you do according to the lecture?
+  Version control is a system that tracks changes in our code. It allows us to save previous versions, see what has changed, and return to an older version if something goes wrong.
+
+11. Explain the difference between Git and GitHub in one or two sentences each.
+ Git: A tool that tracks changes in files and helps manage different versions of a project.
+ GitHub: An online platform where we can store Git projects, share code and work with other developers
+
+12. Write the two commands needed to configure your Git identity (name and email) for the first time on a new machine.
+git config --global user.name "Bekmurod01"
+git config --global user.email "your@email.com"
+
+13. What's the difference between git init and git clone <url>? When would you use each?
+ git init creates a new Git repository in the current folder. We use it when starting a new project.
+ git clone <url> copies an existing repository from GitHub to our computer. We use it when working on an existing project.
+
+14. List, in order, the four commands of the core Git workflow, and what each one does.
+ git status – checks which files have changed.
+ git add . – adds changed files to the staging area.
+ git commit -m "message" – saves the changes with a message.
+ git push – uploads our commits to GitHub.
+
+14. List, in order, the four commands of the core Git workflow, and what each one does.
+ git status – checks which files have changed.
+ git add . – adds changed files to the staging area.
+ git commit -m "message" – saves the changes with a message.
+ git push – uploads our commits to GitHub.
+
+15. Write the three commands the lecture uses to connect a local repository to GitHub, upload your local commits, and fetch and merge remote changes.
+git remote add origin <url>
+git push -u origin main
+git pull origin main
+
+
+ git remote add connects our local repository to GitHub.
+ git push uploads our commits.
+ git pull downloads and merges remote changes.
+
+16. Write a single command that both creates a new branch called feature/login and switches to it.
+git checkout -b feature/login
+
+17. A merge produces conflict markers like <<<<<<< HEAD, =======, and >>>>>>> branch-name inside a file. What do the two sections between those markers represent, and what must you do before committing?
+The first section contains our current branch changes, and the second section contains changes from the branch we are merging.
+
+18. You already pushed a commit with a typo in its message to a shared branch. Write the two commands that fix the message safely without breaking your teammates' clones.
+For a shared branch, changing an existing commit message requires rewriting history, which can cause problems for teammates.
+
+19. Describe, step by step, how you would squash your last 3 messy commits on a branch into one clean commit before opening a pull request.
+First, I would open the interactive rebase:
+git rebase -i HEAD~3
+
+20. Why might a team choose Git LFS, or a package registry, instead of committing a 40 MB .aar file directly into the repository?
+A 40 MB file can make a Git repository large and slow. Git LFS or a package registry can store large files separately, keeping the main repository smaller and easier to manage.
+
+21. What is the difference between a reviewer and an assignee on a pull request?
+ Reviewer: A person who checks the code and gives feedback before merging.
+ Assignee: A person responsible for working on the pull request.
+
+22. What's the difference between a label and a milestone on GitHub, and when would you reach for a Project instead of either?
+ Label: Used to organize issues and pull requests, for example, bug or feature.
+ Milestone: Used to group issues and pull requests for a specific goal or deadline.
+ Project: Used to manage and track tasks across a project using tables or boards.
+
+23. Write a one-line addition to a pull request description that would automatically close issues #42 and #17 the moment the PR merges.Closes #42 and Closes #17
+When the pull request is merged, GitHub automatically closes both issues.
+
+24. Name three things the GitHub CLI (gh) lets you do without leaving the terminal, including the exact command for opening a pull request.
+GitHub CLI allows us to manage GitHub directly from the terminal.
+
+25. List the seven Activity lifecycle callbacks in the order they would typically fire when a user opens the app, backgrounds it, and then returns to it (without the Activity being destroyed).
+The Activity lifecycle describes the different stages of an Android application.
+
+26. Name three Fragment lifecycle callbacks that don't have a direct Activity equivalent, and briefly explain what each is for.
+ onAttach() – called when the Fragment is connected to its Activity.
+ onCreateView() – used to create the Fragment's user interface.
+ onDetach() – called when the Fragment is disconnected from its Activity.
+
+27. According to the lecture, why do fragments generally have a lower memory footprint than starting a new activity for the same content?
+Fragments are usually lighter because they are parts of an existing Activity. They can share the same Activity instead of creating a completely new one.
+
+28. Explain how fragments enable more seamless UI transitions than switching between activities.
+Fragments allow us to change only a part of the screen instead of opening a completely new Activity. This makes navigation smoother and helps keep the application experience simple.
